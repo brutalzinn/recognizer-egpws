@@ -1,0 +1,13 @@
+# Webhooks that receive recognized sounds (payload: see webhooks.py).
+# Add one with `make webhook-add URL=https://...` or by hand:
+#
+# [[webhook]]
+# url = "https://example.com/hook"   # required
+# secret_env = "HOOK_SECRET"         # optional: sign with this env var's value
+# secret = "..."                     # optional: or with this literal secret
+# sounds = ["PULL UP", "TERRAIN"]    # optional: only these sounds (default all)
+# min_score = 0.6                    # optional: only detections scoring >= this
+# enabled = false                    # optional: keep the entry, send nothing
+
+[[webhook]]
+url = "https://webhook.site/b2a89427-18b2-41c5-8e41-421e62b7dad7"
